@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { geistMono, instrumentSerif, inter } from "../fonts";
 import "../styles/globals.css";
 import { AUTOR, DESCRICAO, SITE, TITULO } from "../lib/site";
+import { AssinaturaCapivara } from "./assinatura-capivara";
 
 const OBRA = `try{if(!sessionStorage.getItem("obraVista")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("obra")}catch(e){}`;
 
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         {children}
         <Analytics />
+        <AssinaturaCapivara />
       </body>
     </html>
   );
